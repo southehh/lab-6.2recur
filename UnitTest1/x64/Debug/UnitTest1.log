@@ -1,0 +1,12 @@
+﻿  pch.cpp
+  UnitTest1.cpp
+C:\Users\mihag\source\repos\pr6.2recur\pr6.2recur\pr6.2recur.cpp(44,12): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  (compiling source file '/UnitTest1.cpp')
+  
+C:\Users\mihag\source\repos\pr6.2recur\UnitTest1\UnitTest1.cpp(15,14): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  (compiling source file '/UnitTest1.cpp')
+  
+C:\Users\mihag\source\repos\pr6.2recur\pr6.2recur\pr6.2recur.cpp(37,1): warning C4715: 'countIndexes': not all control paths return a value
+C:\Users\mihag\source\repos\pr6.2recur\pr6.2recur\pr6.2recur.cpp(28,1): warning C4715: 'sumIndexes': not all control paths return a value
+     Creating library C:\Users\mihag\source\repos\pr6.2recur\x64\Debug\UnitTest1.lib and object C:\Users\mihag\source\repos\pr6.2recur\x64\Debug\UnitTest1.exp
+  UnitTest1.vcxproj -> C:\Users\mihag\source\repos\pr6.2recur\x64\Debug\UnitTest1.dll

@@ -1,0 +1,5 @@
+﻿  pr6.2recur.cpp
+C:\Users\mihag\source\repos\pr6.2recur\pr6.2recur\pr6.2recur.cpp(44,12): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+C:\Users\mihag\source\repos\pr6.2recur\pr6.2recur\pr6.2recur.cpp(37,1): warning C4715: 'countIndexes': not all control paths return a value
+C:\Users\mihag\source\repos\pr6.2recur\pr6.2recur\pr6.2recur.cpp(28,1): warning C4715: 'sumIndexes': not all control paths return a value
+  pr6.2recur.vcxproj -> C:\Users\mihag\source\repos\pr6.2recur\x64\Debug\pr6.2recur.exe
